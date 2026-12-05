@@ -23,8 +23,9 @@ const mounts = [];
 // stretched without visible loss. Grain is the only fine detail, so low power drops it.
 function pixelBudget(level) {
   if (level >= 1) return { minPixelRatio: 0.5, maxPixelCount: 480 * 270 };
+  // Phone screens are 2-3x dense; a soft gradient does not need that, so cap near 1 pixel per CSS pixel
   return isSmallScreen
-    ? { minPixelRatio: 1, maxPixelCount: 960 * 540 }
+    ? { minPixelRatio: 1, maxPixelCount: 720 * 400 }
     : { minPixelRatio: 1, maxPixelCount: 1600 * 900 };
 }
 

@@ -22,10 +22,14 @@
 
   var nav = navigator;
   var conn = nav.connection || {};
-  var modest = (nav.hardwareConcurrency || 8) <= 4 ||
-    (nav.deviceMemory || 8) <= 4 ||
+  var mq = function (q) { return !!(window.matchMedia && matchMedia(q).matches); };
+  // Phones: core counts say little (cheap Android phones have 8 slow cores, and Safari
+  // does not report real numbers), so judge them by memory and by measured frames instead
+  var touch = mq('(pointer: coarse)');
+  if (touch) root.classList.add('touch');
+  var modest = (touch ? (nav.deviceMemory || 8) <= 3 : (nav.hardwareConcurrency || 8) <= 4 || (nav.deviceMemory || 8) <= 4) ||
     conn.saveData === true ||
-    (window.matchMedia && matchMedia('(prefers-reduced-transparency: reduce)').matches);
+    mq('(prefers-reduced-transparency: reduce)');
 
   function setLow(level) {
     if (forced === 'high') return;

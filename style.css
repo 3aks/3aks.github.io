@@ -1240,3 +1240,8 @@ button, .btn, [role="button"], .filter-tab, .term-pill, .nav-link, .mobile-nav-l
 .low-power .mobile-nav { background: rgba(10, 10, 12, 0.98); }
 /* Reveal: fade and rise only; blurring many elements at once is the costliest part */
 .low-power.js .reveal { filter: none; transition-property: opacity, transform; }
+
+/* Touch devices (phones, tablets): mobile GPUs pay most for blur while scrolling.
+   Keep glass on the few fixed bars, and skip the blur-up on reveals, which run as you scroll. */
+.touch.js .reveal { filter: none; transition-property: opacity, transform; }
+.touch .hero-status { -webkit-backdrop-filter: none; backdrop-filter: none; background: rgba(40, 40, 44, 0.9); }

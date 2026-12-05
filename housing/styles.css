@@ -800,3 +800,12 @@ input[type="range"]::-moz-range-thumb {
   .low-power .property-card { transition: transform 250ms var(--ease-out); }
   .low-power .property-card:hover { box-shadow: inset 0 0 0 1px var(--border-strong); }
 }
+
+/* Touch devices: every card carries blurred badges; blur on dozens of them makes scrolling stutter on phones */
+.touch .badge-walk, .touch .badge-source, .touch .badge-pal, .touch .gallery-dots, .touch .stat-card {
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.touch .badge-walk, .touch .badge-source, .touch .gallery-dots { background: rgba(0, 0, 0, 0.72); }
+.touch .badge-pal { background: rgba(4, 120, 87, 0.9); }
+.touch .stat-card { background: rgba(28, 28, 32, 0.85); }
