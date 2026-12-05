@@ -444,6 +444,7 @@ function createCardHTML(p, index) {
         </div>
         <div class="badge-top-right">
           <span class="badge-source">${escapeHtml(p.source)}</span>
+          ${p.pal ? '<span class="badge-pal" title="Agent is PAL accredited (pal-online.org.uk)">PAL accredited</span>' : ''}
         </div>
       </div>
 

@@ -582,6 +582,18 @@ input[type="range"]::-moz-range-thumb {
 .walk-10m::before { background: var(--walk-gold); }
 .walk-15m::before { background: var(--walk-purple); }
 .badge-source { font-weight: 500; color: var(--text-2); }
+/* Hertfordshire: agent on the PAL accredited list */
+.badge-pal {
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: rgba(4, 120, 87, 0.75);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  color: #ecfdf5;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
 
 .card-content {
   display: flex;
@@ -743,7 +755,7 @@ input[type="range"]::-moz-range-thumb {
   .property-card { border-radius: 14px; }
   .card-media { aspect-ratio: 4 / 3; }
   .badge-top-left { top: 6px; left: 6px; }
-  .badge-walk, .badge-source { padding: 2px 7px; font-size: 10px; }
+  .badge-walk, .badge-source, .badge-pal { padding: 2px 7px; font-size: 10px; }
   .badge-source, .price-sub, .also-on { display: none; }
   .gallery-dots { bottom: 8px; gap: 4px; padding: 3px 5px; }
   .gallery-dot { width: 5px; height: 5px; }
