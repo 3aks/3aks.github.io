@@ -1,15 +1,14 @@
 ﻿Address,Bedrooms,Bathrooms,Walking distance to SU (m),Walk to SU (min),Price PPPW (£),Total Monthly (£),Bills Included,Available,Agent,URL
 "Stare Green, Coventry, CV4",4,3,1301,16,196.15,3400,No,01/08/2027,OpenRent,https://www.rightmove.co.uk/properties/95314812
+"Old Mill Avenue, 1st Floor flat, Canley, Coventry, CV4",6,6,1426,18,160.38,4170,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/96255630
 "Coventry, Cannon Park, CV4 7DL",7,7,1461,18,197.0,5976,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1444970164/coventry/cannon-park/7-bedroom-student-house/coventry
 "Freeburn Causeway, Cannon Park, CV4 8FQ",4,1,1572,20,151.0,2617,Yes,02/08/2027,UniHomes,https://www.unihomes.co.uk/property/1064234904/coventry/cannon-park/4-bedroom-student-house/freeburn-causeway
-"Sir Henry Parkes Road, Canley, Coventry",7,7,1577,20,148.35,4500,No,02/08/2027,Prominence Estates,https://www.rightmove.co.uk/properties/95831229
 "Sir Henry Parkes Road, Canley, Coventry",5,2,1578,20,103.71,2247,No,02/08/2027,Prominence Estates,https://www.rightmove.co.uk/properties/95489916
 "Leam Green, Coventry, CV4",4,4,1582,20,201.63,3495,No,01/08/2027,OpenRent,https://www.rightmove.co.uk/properties/94698342
 "Leam Green, Coventry, CV4",4,3,1585,20,141.92,2460,No,01/09/2027,OpenRent,https://www.rightmove.co.uk/properties/96210693
 "Coventry, Cannon Park, CV4 8EJ",7,7,1586,20,167.0,5066,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1757982678/coventry/cannon-park/7-bedroom-student-house/coventry
 "Charter Avenue, Canley",4,1,1609,20,112.5,1950,No,18/09/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/94767810
 "Charter Avenue, Canley, Coventry, CV4",4,1,1611,20,103.85,1800,No,01/09/2027,Red Brick Sales & Lettings,https://www.rightmove.co.uk/properties/95641980
-"Charter Avenue, Canley, Coventry, CV4",7,7,1611,20,123.63,3750,No,01/08/2027,Red Brick Sales & Lettings,https://www.rightmove.co.uk/properties/95790963
 "Freeburn Causeway, Cannon Park, CV4 8FP",5,3,1628,20,140.0,3033,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/2110700839/coventry/cannon-park/5-bedroom-student-house/freeburn-causeway
 "Charter Avenue, Coventry",8,3,1663,21,116.25,4030,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95100372
 "Leam Green, Coventry, CV4",4,2,1667,21,178.56,3095,No,01/07/2027,OpenRent,https://www.rightmove.co.uk/properties/95082678
@@ -30,14 +29,12 @@
 "Charter Avenue, Coventry, CV4",5,5,1955,24,168.0,3640,Yes,01/09/2027,OpenRent,https://www.rightmove.co.uk/properties/95488101
 Large Student Property for Warwick Students.,8,8,1955,24,144.23,5000,No,01/07/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/128158628
 "Sheriff Avenue, Coventry, CV4 8FE",6,6,1980,25,169.04,4395,No,18/08/2027,SBK Lettings Limited,https://www.rightmove.co.uk/properties/94962153
-"Lapwing Place, Coventry, Cv4 8ne",4,2,2002,25,150.0,2600,No,01/09/2027,1st Sales and Lettings,https://www.rightmove.co.uk/properties/96056574
 "Pershore Place, Coventry, CV4",4,2,2027,25,170.19,2950,No,01/08/2027,OpenRent,https://www.rightmove.co.uk/properties/94866381
 "Coventry, Chapelfields, CV4 8ER",7,7,2076,26,197.0,5976,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1417284202/coventry/chapelfields/7-bedroom-student-house/coventry
 "Coventry, Earlsdon, CV5 6BL",4,4,2138,27,153.0,2652,Yes,20/08/2027,UniHomes,https://www.unihomes.co.uk/property/1877731624/coventry/earlsdon/4-bedroom-student-house/coventry
 "Wendiburgh Street, Canley",4,1,2166,27,92.31,1600,No,04/08/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/94856859
 "111 Sir Henry Parkes Road, Coventry, CV5",4,4,2235,28,126.0,2184,No,20/08/2027,Henry's Estate Agents,https://www.onthemarket.com/details/20637652/
 "Coventry, Cannon Park, CV4 8FS",6,6,2260,28,150.0,3900,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/835012513/coventry/cannon-park/6-bedroom-student-house/coventry
-"Kele Road, Coventry",5,3,2268,28,115.38,2500,No,01/08/2027,Accord Lets,https://www.rightmove.co.uk/properties/96186873
 "John Rous Avenue, Coventry, CV4",4,4,2299,29,127.0,2201,No,01/09/2027,PropertyLoop,https://www.onthemarket.com/details/16494735/
 "Founder Close, Coventry, West Midlands, CV4",5,2,2316,29,101.54,2200,No,01/08/2027,Leaders Lettings,https://www.rightmove.co.uk/properties/95373189
 "Silver Birch Avenue, Canley, Coventry,",3,2,2320,29,138.46,1800,No,01/09/2027,1st Sales and Lettings,https://www.rightmove.co.uk/properties/169370420
@@ -46,7 +43,7 @@ Large Student Property for Warwick Students.,8,8,1955,24,144.23,5000,No,01/07/20
 "Greenfinch Road, Coventry, CV4 8EN",3,2,2344,29,130.77,1700,Yes,01/08/2027,Cloud9 Estates Ltd,https://www.rightmove.co.uk/properties/96190728
 "John Rous, Cannon Park, CV4 8ES",7,5,2418,30,155.0,4702,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1188776694/coventry/cannon-park/7-bedroom-student-house/john-rous
 "Canley Road, Coventry ",5,2,2461,31,115.38,2500,No,01/08/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/153796340
-"John Rous Avenue, Canley, Coventry",7,7,2484,31,148.35,4500,No,02/08/2027,Prominence Estates,https://www.rightmove.co.uk/properties/95591793
+"John Rous Avenue, Chapelfields, CV4 8EU",7,7,2470,31,170.0,5157,Yes,02/08/2027,UniHomes,https://www.unihomes.co.uk/property/1304704528/coventry/chapelfields/7-bedroom-student-house/john-rous-avenue
 "Coventry, Tile Hill, CV4 8NB",4,3,2519,31,148.0,2565,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/32513610/coventry/tile-hill/4-bedroom-student-house/coventry
 "Cherry Tree Drive, Coventry, CV4",4,3,2556,32,127.0,2201,No,01/09/2027,PropertyLoop,https://www.onthemarket.com/details/16243722/
 "Founder Close, Cannon Park, CV4 8BS",5,2,2569,32,126.54,2742,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/556337819/coventry/cannon-park/5-bedroom-student-house/founder-close
@@ -56,7 +53,7 @@ Large Student Property for Warwick Students.,8,8,1955,24,144.23,5000,No,01/07/20
 "Tile Hill Lane, Tile Hill, Coventry, Cv4 9dw",3,2,3381,42,130.38,1695,No,01/09/2027,1st Sales and Lettings,https://www.rightmove.co.uk/properties/170048528
 "Tile Hill Lane, Coventry",3,1,3426,43,130.38,1695,No,24/09/2027,1st Sales and Lettings,https://www.rightmove.co.uk/properties/170049554
 "Stanley Road, Earlsdon, Coventry, CV5",4,2,3682,46,113.37,1965,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95053569
-"Earlsdon Street, Earlsdon, CV5 6EL",6,2,3737,47,116.0,3016,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/913652259/coventry/earlsdon/6-bedroom-student-house/earlsdon-street
+"Earlsdon Street, Coventry",6,2,3736,47,107.31,2790,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/96267303
 "Earlsdon Street, Earlsdon, CV5 6EJ",5,1,3784,47,112.6,2440,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/465228013/coventry/earlsdon/5-bedroom-student-house/earlsdon-street
 "Kingsland Avenue, Earlsdon, Coventry",4,2,3856,48,98.08,1700,No,01/08/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/94767867
 "Hearsall Lane, Earlsdon, Coventry, CV5",4,1,3897,49,94.62,1640,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95049846
@@ -76,7 +73,7 @@ Large Student Property for Warwick Students.,8,8,1955,24,144.23,5000,No,01/07/20
 "Westwood Road, Earlsdon, Coventry, CV5",4,4,4342,54,120.0,2080,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95093526
 "Stoneleigh Road, Kenilworth, Warwickshire, CV8",4,1,4372,55,109.62,1900,No,02/08/2027,Leaders Lettings,https://www.rightmove.co.uk/properties/94695507
 "Broomfield Road, Earlsdon, CV5 6JY",6,3,4442,56,138.0,3588,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/409093406/coventry/earlsdon/6-bedroom-student-house/broomfield-road
-"Albany Road, Earlsdon, Coventry, CV5",6,3,4444,56,129.17,3358,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95980614
+"Albany Road, Earlsdon, Coventry, CV5",6,3,4444,56,135.83,3532,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95980614
 "Broomfield Road, Coventry, CV5",4,4,4446,56,129.81,2250,No,01/08/2027,OpenRent,https://www.rightmove.co.uk/properties/95379873
 "Winifred Avenue, Coventry",5,3,4544,57,110.77,2400,No,01/09/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/94766775
 "49 Finham Road, Kenilworth, Warwickshire, CV8",3,1,4719,59,79.85,1038,No,01/09/2027,Belvoir,https://www.rightmove.co.uk/properties/104335853
@@ -85,7 +82,6 @@ Large Student Property for Warwick Students.,8,8,1955,24,144.23,5000,No,01/07/20
 "Friars Road, Coventry, CV1",6,3,5704,71,122.0,3172,Yes,01/09/2027,OpenRent,https://www.rightmove.co.uk/properties/94712139
 "Friars Road, City Centre, CV1 2LL",8,8,5718,71,143.0,4957,Yes,01/09/2027,UniHomes,https://www.unihomes.co.uk/property/1259371065/coventry/city-centre/8-bedroom-student-house/friars-road
 "Waverley Road, Kenilworth, CV8",4,1,5847,73,115.38,2000,No,04/08/2027,Leaders Lettings,https://www.rightmove.co.uk/properties/95814255
-"Gillquart Way, Coventry, CV1",3,3,6306,79,115.38,1500,No,01/07/2027,Belvoir,https://www.rightmove.co.uk/properties/95662149
 Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https://www.onthemarket.com/details/4842565/
 "Gillquart Way, City Centre, CV1 2UE",4,3,6437,80,137.0,2375,Yes,02/08/2027,UniHomes,https://www.unihomes.co.uk/property/108692333/coventry/city-centre/4-bedroom-student-house/gillquart-way
 "The Moorings, Canal Basin, Coventry, CV1",4,3,6595,82,109.62,1900,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95100675
@@ -121,13 +117,13 @@ Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https
 "Irving Road, Hillfields, CV12AX",5,2,7107,89,145,3142,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/252534-5-bed-house-hillfields-coventry
 "Irving Road, Hillfields, CV12AX",5,2,7107,89,145,3142,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/252533-5-bed-house-hillfields-coventry
 "Irving Road, Coventry",6,6,7109,89,126.92,3300,No,01/09/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95506152
+"Willowbank Mews, Hillfields, CV12BN",3,6,7110,89,129,1677,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275804-3-bed-house-hillfields-coventry
+"Willowbank Mews, Hillfields, CV12BN",6,6,7110,89,129,3354,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275801-6-bed-house-hillfields-coventry
 "Willowbank Mews, Hillfields, CV12BN",4,6,7110,89,129,2236,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275803-4-bed-house-hillfields-coventry
 "Willowbank Mews, Hillfields, CV12BN",4,2,7110,89,129,2236,No,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/274143-4-bed-house-hillfields-coventry
-"Willowbank Mews, Hillfields, CV12BN",6,6,7110,89,129,3354,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275801-6-bed-house-hillfields-coventry
-"Willowbank Mews, Hillfields, CV12BN",3,6,7110,89,129,1677,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275804-3-bed-house-hillfields-coventry
 "Willowbank Mews, Hillfields, CV12BN",5,6,7110,89,129,2795,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275802-5-bed-house-hillfields-coventry
-"Willowbank Mews, Hillfields, CV12BN",9,6,7110,89,129,5031,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275799-9-bed-house-hillfields-coventry
 "Willowbank Mews, Hillfields, CV12BN",9,6,7110,89,129,5031,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275798-9-bed-house-hillfields-coventry
+"Willowbank Mews, Hillfields, CV12BN",9,6,7110,89,129,5031,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275799-9-bed-house-hillfields-coventry
 "Willowbank Mews, Hillfields, CV12BN",7,6,7110,89,129,3913,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/275800-7-bed-house-hillfields-coventry
 "Gulson Road, Stoke, Coventry",6,6,7111,89,119.23,3100,No,02/08/2027,Prominence Estates,https://www.rightmove.co.uk/properties/95143326
 "Irving Road, Hillfields, CV12AX",3,3,7112,89,165,2145,Yes,01/07/2027,Mercia Student Lets,https://www.accommodationforstudents.com/property/279018-3-bed-house-hillfields-coventry
@@ -136,10 +132,10 @@ Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https
 "Gulson Road, City centre, CV12JD",5,5,7144,89,130,2817,Yes,01/07/2027,Mercia Student Lets,https://www.accommodationforstudents.com/property/131609-5-bed-house-city-centre-coventry
 "Terry Road, Coventry, West Midlands, CV1",4,5,7159,89,131.54,2280,No,01/07/2027,1st Class Student Homes,https://www.rightmove.co.uk/properties/115461734
 "Botoner Road, City Centre, CV1 2DA",4,4,7162,90,175.0,3033,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/775096119/coventry/city-centre/4-bedroom-student-house/botoner-road
-"Terry Road, Hillfields, CV12AW",5,6,7171,90,120,2600,Yes,07/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255690-5-bed-house-hillfields-coventry
 "Terry Road, Hillfields, CV12AW",5,6,7171,90,120,2600,Yes,01/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255695-5-bed-house-hillfields-coventry
-"Terry Road, Hillfields, CV12AW",5,5,7171,90,120,2600,Yes,07/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255692-5-bed-house-hillfields-coventry
 "Terry Road, Hillfields, CV12AW",5,6,7171,90,120,2600,Yes,07/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255694-5-bed-house-hillfields-coventry
+"Terry Road, Hillfields, CV12AW",5,5,7171,90,120,2600,Yes,07/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255692-5-bed-house-hillfields-coventry
+"Terry Road, Hillfields, CV12AW",5,6,7171,90,120,2600,Yes,07/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255690-5-bed-house-hillfields-coventry
 "Terry Road, Coventry, West Midlands, CV1",5,5,7174,90,126.92,2750,No,01/07/2027,1st Class Student Homes,https://www.rightmove.co.uk/properties/118134548
 "Northfield Road, Hillfields, CV12BP",5,5,7178,90,120,2600,Yes,01/08/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255689-5-bed-house-hillfields-coventry
 "Terry Road, Whitley village, CV12BA",4,4,7178,90,127,2201,Yes,07/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255724-4-bed-house-whitley-village-coventry
@@ -156,7 +152,7 @@ Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https
 "St. Margaret Road, Stoke, Coventry",5,5,7245,91,113.08,2450,No,02/08/2027,Prominence Estates,https://www.rightmove.co.uk/properties/95165184
 "St Margaret Road, Coventry CV1",5,5,7245,91,113.0,2448,No,02/08/2027,Prominence Estates,https://www.onthemarket.com/details/20699601/
 "Terry Road, Charterhouse, Coventry, CV1",3,1,7247,91,100.38,1305,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95840784
-"St. Margaret Road, Coventry",5,5,7250,91,138.46,3000,No,02/08/2027,GLB Property Services Limited,https://www.rightmove.co.uk/properties/96021114
+"St. Margaret Road, Coventry",5,5,7250,91,126.92,2750,No,02/08/2027,GLB Property Services Limited,https://www.rightmove.co.uk/properties/96021114
 "Terry Road, Whitley village, CV12AZ",4,5,7291,91,130,2253,Yes,01/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/309871-4-bed-house-whitley-village-coventry
 "Humber Avenue, Coventry, West Midlands, CV1",5,5,7313,91,126.92,2750,No,01/07/2027,1st Class Student Homes,https://www.rightmove.co.uk/properties/115455434
 "Wren Street, Hillfields, CV24FT",6,6,7320,92,120,3120,Yes,10/09/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255697-6-bed-house-hillfields-coventry
@@ -167,14 +163,15 @@ Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https
 "King Richard Street, Coventry, West Midlands, CV2",5,2,7408,93,93.23,2020,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95053758
 "Grantham Street, Stoke, Coventry, CV2",3,3,7482,94,114.23,1485,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95093871
 "St. Georges Road, Ball hill, CV12DJ",6,6,7485,94,175,4550,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/273912-6-bed-house-ball-hill-coventry
-"St. Georges Road, Ball hill, CV12DJ",6,2,7486,94,135,3510,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/252502-6-bed-house-ball-hill-coventry
 "St. Georges Road, Ball hill, CV12DJ",6,2,7486,94,135,3510,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/252500-6-bed-house-ball-hill-coventry
+"St. Georges Road, Ball hill, CV12DJ",6,2,7486,94,135,3510,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/252502-6-bed-house-ball-hill-coventry
 "St. Georges Road, Ball hill, CV12DJ",6,2,7486,94,135,3510,Yes,01/07/2027,Lettuce Student Accommodation,https://www.accommodationforstudents.com/property/255014-6-bed-house-ball-hill-coventry
 "Grantham Street, Ball hill, CV24FP",8,9,7522,94,127,4403,Yes,01/07/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/258089-8-bed-house-ball-hill-coventry
 "Nicholls Street, Hillfields, CV24GY",5,6,7567,95,120,2600,Yes,01/08/2027,1st Class Student Homes,https://www.accommodationforstudents.com/property/255691-5-bed-house-hillfields-coventry
 "King Richard Street, Stoke, CV2 4FU",5,2,7583,95,118.2,2561,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/575702140/coventry/stoke/5-bedroom-student-house/king-richard-street
 "Bolingbroke Road, Stoke, Coventry, CV3",4,1,7844,98,80.77,1400,No,01/08/2027,Wise Lettings,https://www.rightmove.co.uk/properties/95095707
 "Hamilton Road, Stoke, CV2 4FH",5,6,8101,101,154.0,3337,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/2081138427/coventry/stoke/5-bedroom-student-house/hamilton-road
+"Vernon Close, Leamington Spa, Warwickshire, CV32",4,2,11464,143,109.33,1895,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/94690938
 "Vernon Close, Leamington Spa",4,2,11464,143,108.17,1875,No,18/09/2027,Envisage Sales & Lettings,https://www.rightmove.co.uk/properties/94719888
 "Wathen Road, Leamington Spa,Warwickshire, CV32",6,3,12314,154,103.65,2695,No,01/08/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/94841493
 "Binswood Avenue, Leamington Spa, CV32",7,2,12340,154,121.98,3700,No,01/08/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/96142530
@@ -221,7 +218,6 @@ Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https
 "36B Willes Road, Leamington Spa",4,1,13897,174,550.0,9533,No,15/08/2027,Student Homes,https://www.rightmove.co.uk/properties/94463511
 "Tachbrook Road, Town Centre, CV31 3DW",7,2,13911,174,156.0,4732,Yes,15/07/2027,UniHomes,https://www.unihomes.co.uk/property/1264380826/leamington-spa/town-centre/7-bedroom-student-house/tachbrook-road
 "25 Tachbrook Road, Leamington Spa",7,2,13919,174,132.69,4025,No,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94500195
-"Russell Terrace, Town Centre, CV31 1HE",5,1,13922,174,118.0,2557,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1541883610/leamington-spa/town-centre/5-bedroom-student-house/russell-terrace
 "Tachbrook Road, Leamington Spa, Warwickshire, CV31",6,2,13929,174,132.69,3450,No,15/07/2027,Leaders Lettings,https://www.rightmove.co.uk/properties/94392339
 "Radford Road, leamington Spa, Warwickshire, CV31",7,2,13948,174,98.08,2975,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/95743248
 "39 Tachbrook Road, Leamington Spa, Warwickshire, CV31",5,2,13961,175,78.23,1695,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/95747034
@@ -229,24 +225,18 @@ Gillquart Way,4,3,6312,79,110.0,1907,No,02/08/2027,Vesta Properties Agency,https
 "Kennan Avenue, Leamington Spa",4,1,13989,175,126.92,2200,No,15/07/2027,Handles Property,https://www.rightmove.co.uk/properties/95082351
 "Tachbrook Road, Leamington Spa, Warwickshire, CV31",4,2,14002,175,137.31,2380,No,01/08/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/94788456
 "101a Willes Road, Leamington Spa",3,1,14027,175,138.46,1800,No,15/08/2027,Student Homes,https://www.rightmove.co.uk/properties/94463952
-"Radford Road, Leamington Spa, Warwickshire, CV31",6,2,14031,175,115.38,3000,No,01/09/2027,Leaders Lettings,https://www.rightmove.co.uk/properties/94391010
 "71 Tachbrook Road, Leamington Spa",5,2,14032,175,150.0,3250,No,15/08/2027,Student Homes,https://www.rightmove.co.uk/properties/94463775
 "Tachbrook Road, Leamington Spa, Warwickshire, CV31",5,2,14102,176,126.92,2750,No,01/08/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/94788477
+"Radford Road, Town Centre, CV31 1JG",6,2,14110,176,138.38,3598,Yes,02/08/2027,UniHomes,https://www.unihomes.co.uk/property/1158797820/leamington-spa/town-centre/6-bedroom-student-house/radford-road
 "95 Radford Road, Leamington Spa",7,2,14116,176,121.15,3675,No,15/08/2027,Student Homes,https://www.rightmove.co.uk/properties/94463979
-"91a Radford Road, Leamington Spa",6,5,14116,176,133.85,3480,No,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94501308
-"Radford Road, North Leamington, CV31 1JZ",7,2,14121,177,144.0,4368,Yes,15/08/2027,UniHomes,https://www.unihomes.co.uk/property/633396908/leamington-spa/north-leamington/7-bedroom-student-house/radford-road
-"Radford Road, North Leamington, CV31 1JZ",6,5,14121,177,159.0,4134,Yes,15/07/2027,UniHomes,https://www.unihomes.co.uk/property/1186321548/leamington-spa/north-leamington/6-bedroom-student-house/radford-road
 "Tachbrook Road, South Leamington, CV31 3EA",5,2,14134,177,124.0,2687,Yes,15/07/2027,UniHomes,https://www.unihomes.co.uk/property/664079140/leamington-spa/south-leamington/5-bedroom-student-house/tachbrook-road
 "97 Tachbrook Road, Leamington Spa",5,2,14137,177,98.08,2125,No,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94558941
 "Tachbrook Road, Leamington Spa, CV31",6,2,14140,177,94.23,2450,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/95743713
 "1 Charlotte Street, Leamington Spa",7,2,14143,177,146.54,4445,No,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94496007
 "Charlotte Street, Leamington Spa",4,1,14143,177,144.23,2500,No,01/08/2027,Accord Lets,https://www.rightmove.co.uk/properties/94564518
-"Tachbrook Road, Town Centre, CV31 3EA",5,2,14166,177,146.0,3163,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/24335296/leamington-spa/town-centre/5-bedroom-student-house/tachbrook-road
 "Leam Terrace, Town Centre, CV31 1DW",4,1,14230,178,131.0,2271,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1211989662/leamington-spa/town-centre/4-bedroom-student-house/leam-terrace
 "Kennan Avenue, Town Centre, CV31 3HZ",4,1,14233,178,154.0,2669,Yes,02/08/2027,UniHomes,https://www.unihomes.co.uk/property/580970564/leamington-spa/town-centre/4-bedroom-student-house/kennan-avenue
-"1 Aylesford Street, Leamington Spa, CV31 2AL",5,2,14268,178,138.23,2995,No,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94462314
 "15 Aylesford Street, Leamington Spa",4,3,14268,178,163.85,2840,No,15/07/2027,Tara & Co,https://www.rightmove.co.uk/properties/95814885
-"Aylesford Street, Town Centre, CV31 2AL",5,2,14270,178,164.0,3553,Yes,15/07/2027,UniHomes,https://www.unihomes.co.uk/property/1281163634/leamington-spa/town-centre/5-bedroom-student-house/aylesford-street
 "23 Aylesford Street, Leamington Spa",5,1,14290,179,117.69,2550,No,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94462620
 "Aylesford Street, Town Centre, CV31 2AH",5,1,14290,179,144.0,3120,Yes,15/07/2027,UniHomes,https://www.unihomes.co.uk/property/414764066/leamington-spa/town-centre/5-bedroom-student-house/aylesford-street
 "Leamington Spa, Town Centre, CV31 2AH",4,1,14290,179,148.0,2565,Yes,15/07/2027,UniHomes,https://www.unihomes.co.uk/property/215696996/leamington-spa/town-centre/4-bedroom-student-house/leamington-spa
@@ -254,6 +244,7 @@ Claremont Road,5,2,14292,179,92.08,1995,No,01/08/2027,Golden Key Estates,https:/
 "Claremont Road, Leamington Spa, Warwickshire, CV31",4,1,14298,179,121.15,2100,No,01/08/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/95745636
 "Shrubland Street, Leamington Spa, Warwickshire, CV31",4,2,14349,179,83.65,1450,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/88184916
 "110 Shrubland Street, Leamington Spa",6,2,14349,179,108.46,2820,No,05/08/2027,Student Homes,https://www.rightmove.co.uk/properties/94565385
+"64 Tachbrook Street, Leamington Spa",4,1,14358,179,126.92,2200,Yes,15/07/2027,Student Homes,https://www.rightmove.co.uk/properties/94550004
 "Tachbrook Road, Leamington Spa, CV31",7,3,14420,180,95.44,2895,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/95143695
 "Leamington Spa, CV31",6,4,14432,180,126.92,3300,No,01/08/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/94842366
 "94, Tachbrook Street, Leamington Spa, CV31 2BH",4,,14435,180,86.25,1495,No,01/09/2027,Golden Key Estates,https://www.rightmove.co.uk/properties/95758200

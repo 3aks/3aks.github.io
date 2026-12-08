@@ -1,13 +1,9 @@
 ﻿Address,Bedrooms,Bathrooms,Walking distance to SU (m),Walk to SU (min),Price PPPW (£),Total Monthly (£),Bills Included,Available,Agent,URL
 "Bishops Rise, Hatfield, ",4,2,923,12,122.31,2120,No,24/08/2027,Strats Estates & Lettings,https://www.rightmove.co.uk/properties/95968335
 "Bishops Rise, Hatfield, AL10",5,1,1053,13,102.69,2225,No,10/08/2027,Nicholas Humphreys,https://www.rightmove.co.uk/properties/95606268
-"Woods Avenue, Hatfield AL10",4,1,1100,14,113.0,1959,No,10/08/2027,Nicholas Humphreys,https://www.onthemarket.com/details/18601000/
 "Aldykes, Hatfield, AL10 8EE",3,1,1119,14,192.31,2500,Yes,26/07/2027,UniHomes,https://www.unihomes.co.uk/property/430941649/hertfordshire/hatfield/3-bedroom-student-house/aldykes
-"Aldykes, Hatfield, AL10 8EE",5,3,1139,14,154.23,3342,Yes,03/08/2027,UniHomes,https://www.unihomes.co.uk/property/351879604/hertfordshire/hatfield/5-bedroom-student-house/aldykes
-"Aldykes, Hatfield, AL10 8EE",4,1,1209,15,166.0,2877,Yes,29/07/2027,UniHomes,https://www.unihomes.co.uk/property/1094141760/hertfordshire/hatfield/4-bedroom-student-house/aldykes
 "Bishops Rise, Hatfield, Hertfordshire",4,1,1215,15,109.62,1900,No,19/08/2027,Strats Estates & Lettings,https://www.rightmove.co.uk/properties/95964120
 "Aldykes, Hatfield, AL10 8EB",4,1,1237,15,166.0,2877,Yes,12/08/2027,UniHomes,https://www.unihomes.co.uk/property/1117123570/hertfordshire/hatfield/4-bedroom-student-house/aldykes
-"Gorse Close, Hatfield AL10",5,2,1282,16,115.0,2492,No,12/08/2027,Nicholas Humphreys,https://www.onthemarket.com/details/18597057/
 "Chennells, Hatfield, Hertfordshire",4,1,1317,16,98.08,1700,No,15/07/2027,Strats Estates & Lettings,https://www.rightmove.co.uk/properties/95964534
 "Broom Close, Hatfield, AL10 9DL",4,1,1388,17,143.0,2479,Yes,12/08/2027,UniHomes,https://www.unihomes.co.uk/property/939256624/hertfordshire/hatfield/4-bedroom-student-house/broom-close
 "Northdown Road, Hatfield, AL10 8SH",5,2,1447,18,141.0,3055,Yes,10/08/2027,UniHomes,https://www.unihomes.co.uk/property/1822870052/hertfordshire/hatfield/5-bedroom-student-house/northdown-road
@@ -38,8 +34,8 @@ Horsa Gardens,6,,,,119.23,3100,Yes,01/07/2027,Nicholas Humphreys,https://www.nic
 De Havilland Close,6,,,,111.54,2900,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/6-bedrooms-terraced-house-in-de-havilland-close-hatfield-al10/78726621-47/
 Cunningham Avenue,5,,,,131.54,2850,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-terraced-house-in-cunningham-avenue-hatfield-al10/78726621-34/
 Cunningham Avenue,5,,,,122.31,2650,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-terraced-house-in-cunningham-avenue-hatfield-al10/78726621-220/
-Aldykes,5,,,,129.23,2800,Yes,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-house-share-in-aldykes-hatfield-al10/78726621-89/
 Martin Close,5,,,,124.62,2700,Yes,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-terraced-house-in-martin-close-hatfield-al10/78726621-225/
+Tiger Moth Way,5,,,,122.31,2650,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-terraced-house-in-tiger-moth-way-hatfield-al10/78726621-99/
 Dragon Road,5,,,,122.31,2650,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-terraced-house-in-dragon-road-hatfield-al10/78726621-81/
 Dragon Road,5,,,,120.0,2600,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-terraced-house-in-dragon-road-hatfield-al10/78726621-78/
 Coney Close,5,,,,122.31,2650,Yes,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/5-bedrooms-house-share-in-coney-close-hatfield-al10/78726621-135/
@@ -55,3 +51,4 @@ Willow Way,4,,,,122.31,2120,No,01/07/2027,Nicholas Humphreys,https://www.nichola
 Bishops Rise,4,,,,117.69,2040,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/4-bedrooms-terraced-house-in-bishops-rise-hatfield-al10/78726621-154/
 Indells,4,,,,115.38,2000,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/4-bedrooms-terraced-house-in-indells-hatfield-al10/78726621-222/
 Woods Avenue,4,,,,112.5,1950,No,10/08/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/4-bedrooms-terraced-house-in-woods-avenue-hatfield-al10/78726621-152/
+Maryland,4,,,,106.73,1850,No,01/07/2027,Nicholas Humphreys,https://www.nicholashumphreys.com/properties-for-letting/4-bedrooms-terraced-house-in-maryland-hatfield-al10/78726621-257/
