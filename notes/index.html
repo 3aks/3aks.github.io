@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Study Hub · Notes</title>
+  <!-- Unlisted page: keep it out of search results -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c1c1e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23ffcc00'/><path d='M30 28h40M30 46h40M30 64h26' stroke='%23fff' stroke-width='8' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <style>
+    :root {
+      --bg: #ffffff; --side: rgba(242,242,247,.78); --side-solid: #f2f2f7; --bar: rgba(255,255,255,.72);
+      --text: #1d1d1f; --text-2: #6e6e73; --text-3: #aeaeb2; --line: rgba(60,60,67,.12);
+      --fill: rgba(120,120,128,.08); --fill-2: rgba(120,120,128,.14); --sel: rgba(120,120,128,.16);
+      --accent: #0071e3; --code-ink: #c41a6b; --mark: rgba(255,204,0,.35);
+      --shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.06);
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI Variable Text", "Segoe UI", "Helvetica Neue", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+      --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+      --ease: cubic-bezier(.32,.72,0,1); /* iOS sheet curve */
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1c1c1e; --side: rgba(28,28,30,.72); --side-solid: #161618; --bar: rgba(28,28,30,.72);
+        --text: #f5f5f7; --text-2: #a1a1a6; --text-3: #636366; --line: rgba(84,84,88,.5);
+        --fill: rgba(120,120,128,.16); --fill-2: rgba(120,120,128,.24); --sel: rgba(120,120,128,.3);
+        --accent: #2997ff; --code-ink: #ff7ab2; --mark: rgba(255,214,10,.28);
+        --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3);
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body { font: 16px/1.6 var(--sans); color: var(--text); background: var(--bg); display: flex; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+    ::selection { background: color-mix(in srgb, var(--accent) 25%, transparent); }
+
+    /* Sidebar: heavier material that separates structure */
+    .side { width: 272px; flex: none; height: 100%; background: var(--side-solid); display: flex; flex-direction: column; font-size: 14px; color: var(--text); border-right: 1px solid var(--line); }
+    .ws { display: flex; align-items: center; gap: 10px; padding: 18px 18px 8px; font-size: 17px; font-weight: 650; letter-spacing: -.01em; }
+    .ws i { width: 28px; height: 28px; border-radius: 7px; background: linear-gradient(180deg, #ffd60a, #ffb800); display: grid; place-items: center; box-shadow: inset 0 0 0 .5px rgba(0,0,0,.08); }
+    .ws i svg { width: 16px; }
+    .search { margin: 6px 12px 6px; position: relative; display: block; }
+    .search input { width: 100%; height: 34px; padding: 0 44px 0 32px; border: 0; border-radius: 10px; background: var(--fill-2); color: var(--text); font: 15px var(--sans); outline: none; transition: box-shadow .2s; }
+    .search input::placeholder { color: var(--text-2); }
+    .search input:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 35%, transparent); }
+    .search input::-webkit-search-cancel-button { display: none; }
+    .search svg { position: absolute; left: 10px; top: 10px; width: 14px; height: 14px; color: var(--text-2); }
+    .search kbd { position: absolute; right: 8px; top: 8px; font: 11px/18px var(--sans); color: var(--text-2); padding: 0 5px; border-radius: 5px; box-shadow: inset 0 0 0 1px var(--line); }
+    .tree { flex: 1; overflow-y: auto; padding: 4px 10px 24px; overscroll-behavior: contain; }
+    .label { padding: 16px 10px 6px; font-size: 12px; font-weight: 600; color: var(--text-2); }
+    .row { display: flex; align-items: center; gap: 8px; width: 100%; min-height: 32px; padding: 5px 10px; border-radius: 8px; text-align: left; color: inherit; text-decoration: none; line-height: 1.3; transition: background-color .12s, transform .1s; -webkit-tap-highlight-color: transparent; }
+    .row:hover { background: var(--fill); }
+    .row:active { transform: scale(.98); background: var(--fill-2); }
+    .row.on { background: var(--sel); font-weight: 600; }
+    .row .ic { width: 18px; height: 18px; flex: none; display: grid; place-items: center; color: var(--text-2); font-size: 14px; }
+    .row.on .ic { color: var(--accent); }
+    .row .tx { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
+    .row .ct { font-size: 12px; color: var(--text-2); font-variant-numeric: tabular-nums; }
+    .group > .row { font-weight: 600; font-size: 13px; color: var(--text-2); margin-top: 6px; }
+    .chev { width: 18px; flex: none; display: grid; place-items: center; transition: transform .3s var(--ease); }
+    .group.closed .chev { transform: rotate(-90deg); }
+    .kids { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .35s var(--ease), opacity .25s; }
+    .kids > div { overflow: hidden; }
+    .group.closed .kids { grid-template-rows: 0fr; opacity: 0; }
+    .side .foot { padding: 12px 20px; font-size: 12px; color: var(--text-2); }
+    .empty { color: var(--text-2); padding: 12px 10px; }
+
+    /* Main + translucent toolbar */
+    main { flex: 1; height: 100%; overflow-y: auto; scroll-behavior: smooth; scroll-padding-top: 72px; }
+    .top { position: sticky; top: 0; z-index: 5; height: 52px; display: flex; align-items: center; gap: 6px; padding: 0 16px; background: var(--bar); -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%); font-size: 14px; box-shadow: 0 1px 0 transparent; transition: box-shadow .2s; }
+    main.scrolled .top { box-shadow: 0 1px 0 var(--line); }
+    .crumb { display: flex; align-items: center; gap: 2px; min-width: 0; }
+    .crumb a { padding: 4px 8px; border-radius: 7px; color: var(--text-2); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 280px; transition: background-color .12s; }
+    .crumb a:last-child { color: var(--text); font-weight: 600; }
+    .crumb a:hover { background: var(--fill); }
+    .crumb span { color: var(--text-3); }
+    .menu { display: none; width: 36px; height: 36px; place-items: center; border-radius: 9px; color: var(--accent); }
+    .menu:active { background: var(--fill-2); }
+    .scrim { display: none; }
+
+    .wrap { display: flex; justify-content: center; gap: 48px; padding: 0 32px; }
+    .page { width: 100%; max-width: 720px; padding: 56px 0 30vh; min-width: 0; }
+    .page.wide { max-width: 1040px; }
+    .enter { animation: enter .42s var(--ease) both; }
+    @keyframes enter { from { opacity: 0; transform: translateY(8px); } }
+    .pic { font-size: 64px; line-height: 1; margin-bottom: 16px; }
+    h1.title { font-size: clamp(2rem, 1.5rem + 2vw, 2.75rem); line-height: 1.08; letter-spacing: -.025em; font-weight: 700; margin: 0 0 10px; text-wrap: balance; }
+    .meta { color: var(--text-2); font-size: 14px; margin-bottom: 32px; }
+
+    /* On this page */
+    .toc { width: 220px; flex: none; position: sticky; top: 52px; align-self: flex-start; max-height: calc(100vh - 52px); overflow-y: auto; padding: 56px 0 24px; font-size: 13px; display: none; }
+    .toc b { display: block; font-size: 12px; font-weight: 600; color: var(--text-2); margin: 0 0 10px 12px; }
+    .toc a { display: block; padding: 4px 12px; color: var(--text-2); text-decoration: none; border-left: 2px solid var(--line); line-height: 1.35; transition: color .15s, border-color .15s; }
+    .toc a.h3 { padding-left: 24px; font-size: 12.5px; }
+    .toc a:hover { color: var(--text); }
+    .toc a.on { color: var(--accent); border-left-color: var(--accent); }
+    @media (min-width: 1280px) { .toc.has { display: block; } }
+
+    /* Note content */
+    .doc { overflow-wrap: break-word; font-size: 16.5px; }
+    .doc > :first-child { margin-top: 0; }
+    .doc h1, .doc h2, .doc h3, .doc h4 { font-weight: 650; margin: 1.9em 0 .45em; scroll-margin-top: 72px; text-wrap: balance; }
+    .doc h1 { font-size: 1.75em; line-height: 1.15; letter-spacing: -.022em; }
+    .doc h2 { font-size: 1.42em; line-height: 1.2; letter-spacing: -.018em; }
+    .doc h3 { font-size: 1.15em; line-height: 1.3; letter-spacing: -.01em; }
+    .doc h4 { font-size: 1em; }
+    .doc p { margin: .55em 0; }
+    .doc strong { font-weight: 650; }
+    .doc a { color: var(--accent); text-decoration: none; }
+    .doc a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .doc ul, .doc ol { margin: .5em 0; padding-left: 1.5em; }
+    .doc li { margin: .3em 0; padding-left: .15em; }
+    .doc li > p { margin: .2em 0; }
+    .doc li::marker { color: var(--text-2); }
+    .doc ol > li::marker { font-variant-numeric: tabular-nums; font-weight: 600; }
+    .doc ul ul { list-style: circle; } .doc ul ul ul { list-style: square; }
+    .doc li:has(> input[type=checkbox]) { list-style: none; margin-left: -1.5em; }
+    .doc input[type=checkbox] { appearance: none; width: 18px; height: 18px; margin: 0 8px -3px 0; border-radius: 50%; border: 1.5px solid var(--text-3); vertical-align: baseline; }
+    .doc input[type=checkbox]:checked { background: var(--accent) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.5 7 11l5-6' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat; border-color: var(--accent); }
+    .doc hr { border: 0; height: 1px; background: var(--line); margin: 2em 0; }
+    .doc blockquote { margin: 1.1em 0; padding: 14px 18px; background: var(--fill); border-radius: 14px; }
+    .doc blockquote > :first-child { margin-top: 0; } .doc blockquote > :last-child { margin-bottom: 0; }
+    .doc code { font: .86em var(--mono); background: var(--fill); color: var(--code-ink); padding: .12em .38em; border-radius: 6px; }
+    .doc pre { background: var(--fill); padding: 18px 20px; border-radius: 14px; overflow-x: auto; font-size: 13.5px; line-height: 1.6; margin: 1em 0; }
+    .doc pre code { background: none; color: inherit; padding: 0; font-size: 1em; }
+    .doc table { border-collapse: separate; border-spacing: 0; margin: 1.1em 0; font-size: 14.5px; line-height: 1.45; display: block; overflow-x: auto; max-width: 100%; width: max-content; border: 1px solid var(--line); border-radius: 14px; }
+    .doc th, .doc td { padding: 10px 14px; text-align: left !important; vertical-align: top; border-bottom: 1px solid var(--line); }
+    .doc th + th, .doc td + td { border-left: 1px solid var(--line); }
+    .doc tr:last-child td { border-bottom: 0; }
+    .doc th { background: var(--fill); font-weight: 600; font-size: 13px; color: var(--text-2); white-space: nowrap; }
+    .doc tbody tr:hover td { background: color-mix(in srgb, var(--fill) 50%, transparent); }
+    .doc details { margin: .7em 0; border-radius: 14px; background: var(--fill); transition: background-color .2s; }
+    .doc details > summary { list-style: none; cursor: pointer; padding: 12px 16px 12px 40px; position: relative; font-weight: 600; border-radius: 14px; -webkit-tap-highlight-color: transparent; }
+    .doc details > summary::-webkit-details-marker { display: none; }
+    .doc details > summary::before { content: ""; position: absolute; left: 17px; top: 50%; width: 7px; height: 7px; border: solid var(--text-2); border-width: 0 2px 2px 0; transform: translateY(-70%) rotate(-45deg); transition: transform .3s var(--ease); }
+    .doc details[open] > summary::before { transform: translateY(-70%) rotate(45deg); }
+    .doc details > summary:hover { background: var(--fill); }
+    .doc details > :not(summary) { margin-left: 16px; margin-right: 16px; }
+    .doc details[open] { padding-bottom: 6px; }
+    .doc details[open] > summary + * { animation: enter .35s var(--ease) both; }
+    .doc img { max-width: 100%; border-radius: 12px; }
+    .doc mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 2px; }
+    .doc .math { margin: 1em 0; overflow-x: auto; overflow-y: hidden; padding: 6px 0; }
+    .doc .katex { font-size: 1.08em; }
+    .doc .mermaid { margin: 1.2em 0; padding: 20px; text-align: center; border-radius: 14px; background: var(--fill); overflow-x: auto; }
+    .doc .mermaid svg { height: auto; display: block; margin: 0 auto; }
+    .doc .mermaid.fit { position: relative; cursor: zoom-in; transition: transform .1s; -webkit-tap-highlight-color: transparent; }
+    .doc .mermaid.fit:active { transform: scale(.99); }
+    .expand { position: absolute; top: 10px; right: 10px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%; background: var(--bar); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); color: var(--text); box-shadow: 0 0 0 .5px var(--line), 0 2px 8px rgba(0,0,0,.08); }
+    /* Full-size diagram viewer */
+    .zoom { position: fixed; inset: 0; z-index: 50; overflow: auto; display: flex; padding: calc(64px + env(safe-area-inset-top)) 24px calc(24px + env(safe-area-inset-bottom)); background: color-mix(in srgb, var(--bg) 82%, transparent); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%); opacity: 0; transition: opacity .3s var(--ease); overscroll-behavior: contain; }
+    .zoom.in { opacity: 1; }
+    .zin { margin: auto; padding: 24px; border-radius: 18px; background: var(--bg); box-shadow: var(--shadow), 0 0 0 .5px var(--line); transform: scale(.96); transition: transform .4s var(--ease); }
+    .zoom.in .zin { transform: none; }
+    .zclose { position: fixed; top: calc(14px + env(safe-area-inset-top)); right: 16px; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; background: var(--fill-2); color: var(--text); }
+    body.zoomed { overflow: hidden; }
+
+    /* Home: inset grouped lists */
+    .cards { columns: 2 340px; column-gap: 24px; }
+    .card { break-inside: avoid; margin: 0 0 24px; }
+    .card h3 { margin: 0 0 8px 14px; font-size: 13px; font-weight: 600; color: var(--text-2); letter-spacing: .01em; }
+    .card .list { background: var(--fill); border-radius: 14px; padding: 4px; }
+    .card .row { min-height: 40px; padding: 8px 12px; border-radius: 10px; font-size: 15px; }
+    .card .row:hover { background: var(--fill-2); }
+
+    @media (max-width: 860px) {
+      /* Phones: let the page itself scroll so Safari's toolbars collapse and tap-status-bar-to-top works */
+      html, body { height: auto; }
+      body { display: block; }
+      body.open { overflow: hidden; }
+      main { height: auto; overflow: visible; }
+      .top { height: calc(52px + env(safe-area-inset-top)); padding: env(safe-area-inset-top) max(8px, env(safe-area-inset-right)) 0 max(8px, env(safe-area-inset-left)); }
+      .wrap { padding: 0 max(20px, env(safe-area-inset-right)) env(safe-area-inset-bottom) max(20px, env(safe-area-inset-left)); }
+      .ws { padding-top: calc(18px + env(safe-area-inset-top)); }
+      .side .foot { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+      .search input { font-size: 16px; height: 40px; } /* under 16px iOS zooms the page on focus */
+      .search svg { top: 13px; }
+      .side .row { min-height: 44px; font-size: 15px; }
+      .group > .row { font-size: 14px; }
+      .crumb a:last-child { max-width: calc(100vw - 80px); }
+      .doc table { font-size: 14px; }
+      .doc th, .doc td { padding: 9px 12px; }
+      .doc pre { font-size: 13px; padding: 14px 16px; border-radius: 12px; }
+      .doc details > summary { padding-top: 14px; padding-bottom: 14px; }
+      .doc .mermaid { padding: 14px; }
+      h1.title { font-size: 1.9rem; }
+      .cards { columns: 1; }
+      .side { position: fixed; z-index: 20; inset: 0 auto 0 0; width: min(320px, 86vw); background: var(--side); -webkit-backdrop-filter: blur(30px) saturate(180%); backdrop-filter: blur(30px) saturate(180%); transform: translateX(-102%); transition: transform .45s var(--ease); box-shadow: var(--shadow); border-right: 0; }
+      body.open .side { transform: none; }
+      .scrim { display: block; position: fixed; inset: 0; z-index: 15; background: rgba(0,0,0,.28); opacity: 0; pointer-events: none; transition: opacity .35s var(--ease); }
+      body.open .scrim { opacity: 1; pointer-events: auto; }
+      .menu { display: grid; width: 44px; height: 44px; }
+      .crumb a:not(:last-child), .crumb span { display: none; }
+      .page { padding-top: 24px; }
+      .doc { font-size: 16px; }
+      .search kbd { display: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+      main { scroll-behavior: auto; }
+    }
+    @media (prefers-reduced-transparency: reduce) {
+      .top, .side { background: var(--bg) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="side" aria-label="Notes">
+    <div class="ws"><i><svg viewBox="0 0 16 16"><path d="M3 4h10M3 8h10M3 12h6" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></i>Study Hub</div>
+    <label class="search"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="7" r="5"/><path d="m11 11 3.5 3.5" stroke-linecap="round"/></svg>
+      <input id="q" type="search" placeholder="Search" aria-label="Search notes" autocomplete="off"><kbd>/</kbd></label>
+    <div class="tree" id="tree"></div>
+    <div class="foot" id="foot"></div>
+  </nav>
+  <div class="scrim" id="scrim"></div>
+  <main id="main">
+    <div class="top">
+      <button class="menu" id="menu" aria-label="Show notes"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="3.5" width="15" height="13" rx="3"/><path d="M8 3.5v13"/></svg></button>
+      <div class="crumb" id="crumb"></div>
+    </div>
+    <div class="wrap">
+      <article class="page" id="page"></article>
+      <aside class="toc" id="toc" aria-label="On this page"></aside>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@14/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script type="module">
+    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+    const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+    mermaid.initialize({ startOnLoad: false, theme: dark ? 'dark' : 'neutral', fontFamily: 'system-ui, -apple-system, "Segoe UI", sans-serif' });
+
+    const $ = s => document.querySelector(s);
+    const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    const docIcon = '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 1.75h5.5L12.5 4.75v9.5H4z" stroke-linejoin="round"/><path d="M9.25 1.75v3.25h3.25M6 8h4.5M6 10.75h4.5" stroke-linecap="round"/></svg>';
+    const icon = n => n.icon || docIcon;
+    const date = s => new Date(s).toLocaleDateString(undefined, { day: 'numeric', month: 'long', year: 'numeric' });
+    // Notes write placeholders like <ip address> in prose: show them as text, keep only real formatting tags.
+    const okTag = /^<\/?(details|summary|br|sup|sub|mark|u|kbd|div)( data-b="\d+")?\s*\/?>$/i;
+    marked.use({ gfm: true, renderer: { html: ({ text }) => text.replace(/<[^>\n]*>/g, t => okTag.test(t) ? t : esc(t)) } });
+
+    const data = await fetch('notes.json').then(r => r.json());
+    const byId = new Map(data.notes.map(n => [n.id, n]));
+    const natural = (a, b) => a.name.localeCompare(b.name, undefined, { numeric: true });
+
+    // Collections keep Anytype's own order; notes in none of them go under "Other".
+    const groups = data.groups.map(g => ({ ...g, notes: g.items.map(id => byId.get(id)).filter(Boolean) }));
+    const grouped = new Set(groups.flatMap(g => g.notes.map(n => n.id)));
+    const other = data.notes.filter(n => !grouped.has(n.id)).sort(natural);
+    if (other.length) groups.push({ id: 'other', name: 'Other', notes: other });
+    const groupIds = new Set(groups.map(g => g.id));
+    const groupOf = new Map(); groups.forEach(g => g.notes.forEach(n => groupOf.has(n.id) || groupOf.set(n.id, g)));
+    const text = new Map(data.notes.map(n => [n.id, (n.name + ' ' + n.md).toLowerCase()]));
+
+    const closed = new Set(JSON.parse(localStorage.getItem('notes-closed') || '[]'));
+    const noteRow = (n, cur) => `<a class="row${n.id === cur ? ' on' : ''}" href="#${n.id}"><span class="ic">${icon(n)}</span><span class="tx">${esc(n.name)}</span></a>`;
+    function renderTree() {
+      const q = $('#q').value.trim().toLowerCase();
+      const cur = location.hash.slice(1);
+      $('#tree').innerHTML = groups.map(g => {
+        const notes = q ? g.notes.filter(n => text.get(n.id).includes(q)) : g.notes;
+        if (q && !notes.length) return '';
+        const shut = !q && closed.has(g.id) && !g.notes.some(n => n.id === cur);
+        return `<div class="group${shut ? ' closed' : ''}" data-g="${g.id}">
+          <button class="row" data-toggle aria-expanded="${!shut}"><span class="chev"><svg width="10" height="10" viewBox="0 0 10 10"><path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="tx">${esc(g.name)}</span><span class="ct">${notes.length}</span></button>
+          <div class="kids"><div>${notes.map(n => noteRow(n, cur)).join('')}</div></div></div>`;
+      }).join('') || '<div class="empty">No results</div>';
+    }
+    $('#tree').addEventListener('click', e => {
+      const t = e.target.closest('[data-toggle]'); if (!t) return;
+      const g = t.parentElement; const shut = g.classList.toggle('closed');
+      t.setAttribute('aria-expanded', !shut);
+      shut ? closed.add(g.dataset.g) : closed.delete(g.dataset.g);
+      localStorage.setItem('notes-closed', JSON.stringify([...closed]));
+    });
+    $('#q').addEventListener('input', renderTree);
+    addEventListener('keydown', e => {
+      if ((e.key === '/' || (e.key === 'k' && (e.ctrlKey || e.metaKey))) && document.activeElement !== $('#q')) { e.preventDefault(); document.body.classList.add('open'); $('#q').focus(); }
+      if (e.key === 'Escape') { document.body.classList.remove('open'); $('#q').blur(); }
+    });
+
+    // Anytype exports some bold with spaces inside the markers ("**word **next") or shifted right
+    // ("p**ublic x **was"); markdown then shows raw **. Repair per line, outside code.
+    function fixSeg(s) {
+      s = s.replace(/(^|[\s(\[|])([^\s*|]{1,4})\*\*([^*]*?[^\s*])(\s+)\*\*(?=\S)/g, '$1**$2$3**$4');
+      const p = s.split('**');
+      if (p.length < 3 || p.length % 2 === 0) return s;
+      for (let i = 1; i < p.length; i += 2) {
+        const [, lead, body, trail] = p[i].match(/^(\s*)([\s\S]*?)([\s(\[]*)$/);
+        p[i - 1] += lead; p[i] = body; p[i + 1] = trail + p[i + 1];
+      }
+      return p.map((x, i) => i % 2 && /[^\s\p{P}]/u.test(x) ? `**${x}**` : x).join('');
+    }
+    function fixBold(md) {
+      let fence = false;
+      return md.split('\n').map(line => {
+        if (/^\s*```/.test(line)) { fence = !fence; return line; }
+        return fence ? line : line.split(/(`[^`]*`)/).map((s, i) => i % 2 ? s : fixSeg(s)).join('');
+      }).join('\n');
+    }
+
+    // Anytype's markdown: $$ blocks hold either TeX or mermaid, table cells end in <br>, links use anytype://.
+    function toHtml(n) {
+      const blocks = [];
+      let md = n.md
+        .replace(/^\$\$\n([\s\S]*?)\n\$\$/gm, (_, src) => `\n<div data-b="${blocks.push(src) - 1}"></div>\n`)
+        .replace(/[ \t]*<br>[ \t]*\|/g, ' |')
+        .replace(/(\|[ \t]*)<br>/g, '$1')
+        .replace(/^((?!\|).*\S.*)\n(?=\|.*\|[ \t]*\n\|[ \t]*:?-)/gm, '$1\n\n') // a table glued to a list item joins the list
+        .replace(/^[ \t]*---[ \t]*$/gm, '\n---\n') // a divider under a line would make it a heading
+        .replace(/anytype:\/\/object\?objectId=(\w+)[^)\s]*/g, '#$1');
+      md = fixBold(md.replace(/^#\s+.*\n/, '')); // title is rendered separately
+      const el = document.createElement('div');
+      el.className = 'doc';
+      el.innerHTML = marked.parse(md);
+      el.querySelectorAll('[data-b]').forEach(d => {
+        const src = blocks[d.dataset.b];
+        if (/^\s*(%%|flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|erDiagram|gantt|pie|mindmap|timeline)/.test(src)) {
+          d.className = 'mermaid'; d.textContent = src.replace(/^%%\{.*\}%%\s*$/gm, '');
+        } else {
+          d.className = 'math'; katex.render(src, d, { displayMode: true, throwOnError: false });
+        }
+      });
+      // The first line of most notes links back to its collection: the breadcrumb already says that.
+      const first = el.firstElementChild;
+      if (first?.matches('p') && first.children.length === 1 && groupIds.has(first.querySelector('a')?.hash.slice(1)) && first.textContent.trim() === first.querySelector('a').textContent.trim()) {
+        if (first.nextElementSibling?.matches('hr')) first.nextElementSibling.remove();
+        first.remove();
+      }
+      el.querySelectorAll('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+      el.querySelectorAll('h1, h2, h3').forEach((h, i) => h.id = 'h' + i);
+      return el;
+    }
+
+    function crumb(parts) {
+      $('#crumb').innerHTML = parts.map(([label, href]) => `<a href="${href}">${esc(label)}</a>`).join('<span>/</span>');
+    }
+
+    // "On this page": headings outline with the current section highlighted.
+    let heads = [];
+    function buildToc(doc) {
+      heads = [...doc.querySelectorAll('h2, h3')];
+      const toc = $('#toc');
+      toc.classList.toggle('has', heads.length > 2);
+      toc.innerHTML = heads.length > 2 ? '<b>On this page</b>' + heads.map(h => `<a href="#${h.id}" data-h="${h.id}" class="${h.tagName.toLowerCase()}">${esc(h.textContent)}</a>`).join('') : '';
+    }
+    $('#toc').addEventListener('click', e => {
+      const a = e.target.closest('a'); if (!a) return;
+      e.preventDefault(); document.getElementById(a.dataset.h).scrollIntoView({ block: 'start' });
+    });
+    // Desktop scrolls inside <main>; phones scroll the page itself.
+    const scroller = () => $('#main').scrollHeight > $('#main').clientHeight + 1 ? $('#main') : document.scrollingElement;
+    let ticking = false;
+    const onScroll = () => {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(() => {
+        ticking = false;
+        $('#main').classList.toggle('scrolled', scroller().scrollTop > 4);
+        let cur = heads[0]; for (const h of heads) { if (h.getBoundingClientRect().top < 120) cur = h; else break; }
+        document.querySelectorAll('.toc a').forEach(a => a.classList.toggle('on', a.dataset.h === cur?.id));
+      });
+    };
+    $('#main').addEventListener('scroll', onScroll, { passive: true });
+    addEventListener('scroll', onScroll, { passive: true });
+
+    let routeSeq = 0;
+    async function route() {
+      const id = location.hash.slice(1);
+      if (/^h\d+$/.test(id)) return; // in-page heading link
+      const token = ++routeSeq;
+      const n = byId.get(id);
+      const page = $('#page');
+      document.body.classList.remove('open');
+      renderTree();
+      $('#main').scrollTo({ top: 0, behavior: 'instant' }); scrollTo({ top: 0, behavior: 'instant' });
+      page.classList.remove('enter'); void page.offsetWidth; page.classList.add('enter');
+      if (!n) {
+        document.title = 'Study Hub · Notes';
+        crumb([['Study Hub', '#']]);
+        page.className = 'page wide enter';
+        buildToc(page.ownerDocument.createElement('div'));
+        page.innerHTML = `<h1 class="title">Study Hub</h1>
+          <div class="meta">${data.notes.length} notes in ${groups.length} collections · synced from Anytype ${date(data.exported)}</div>
+          <div class="cards">${groups.map(g => `<section class="card"><h3>${esc(g.name)} · ${g.notes.length}</h3><div class="list">${g.notes.map(n => noteRow(n)).join('')}</div></section>`).join('')}</div>`;
+        return;
+      }
+      const g = groupOf.get(n.id);
+      document.title = n.name;
+      crumb([['Study Hub', '#'], ...(g ? [[g.name, '#']] : []), [n.name, '#' + n.id]]);
+      page.className = 'page enter';
+      page.innerHTML = `${n.icon ? `<div class="pic">${n.icon}</div>` : ''}<h1 class="title">${esc(n.name)}</h1>
+        <div class="meta">${[g?.name, n.modified && 'Edited ' + date(n.modified)].filter(Boolean).map(esc).join(' · ')}</div>`;
+      const doc = toHtml(n);
+      page.append(doc);
+      buildToc(doc);
+      document.querySelector('.row.on')?.scrollIntoView({ block: 'nearest' });
+      await new Promise(requestAnimationFrame);
+      if (token !== routeSeq) return; // user already moved on: don't draw into a replaced page
+      await mermaid.run({ nodes: page.querySelectorAll('.mermaid') }).catch(e => console.warn('diagram', e));
+      // Natural size, scrolling sideways when wide: shrinking to fit made labels unreadable.
+      // Fit the page width (never upscale); diagrams that had to shrink open full size on tap.
+      page.querySelectorAll('.mermaid svg').forEach(s => {
+        const w = s.viewBox.baseVal.width, m = s.parentElement;
+        s.style.width = '100%'; s.style.maxWidth = w + 'px';
+        if (s.getBoundingClientRect().width < w - 1) {
+          m.classList.add('fit'); m.tabIndex = 0; m.setAttribute('role', 'button'); m.setAttribute('aria-label', 'Open diagram full size');
+          m.insertAdjacentHTML('beforeend', '<span class="expand" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M8.5 1.5h4v4M5.5 12.5h-4v-4M12.5 1.5 8 6M1.5 12.5 6 8"/></svg></span>');
+        }
+      });
+    }
+
+    // Full-size diagram viewer
+    function openZoom(m) {
+      const svg = m.querySelector('svg').cloneNode(true);
+      svg.style.width = svg.viewBox.baseVal.width + 'px'; svg.style.maxWidth = 'none';
+      const z = document.createElement('div');
+      z.className = 'zoom'; z.setAttribute('role', 'dialog'); z.setAttribute('aria-label', 'Diagram');
+      z.innerHTML = '<button class="zclose" aria-label="Close"><svg width="14" height="14" viewBox="0 0 14 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 2l10 10M12 2 2 12"/></svg></button><div class="zin"></div>';
+      z.querySelector('.zin').append(svg);
+      const close = () => { z.classList.remove('in'); document.body.classList.remove('zoomed'); setTimeout(() => z.remove(), 300); m.focus({ preventScroll: true }); };
+      z.addEventListener('click', e => { if (e.target === z || e.target.closest('.zclose')) close(); });
+      z.addEventListener('keydown', e => e.key === 'Escape' && close());
+      document.body.append(z); document.body.classList.add('zoomed');
+      requestAnimationFrame(() => { z.classList.add('in'); z.querySelector('.zclose').focus(); });
+    }
+    $('#page').addEventListener('click', e => { const m = e.target.closest('.mermaid.fit'); if (m) openZoom(m); });
+    $('#page').addEventListener('keydown', e => { const m = e.target.closest?.('.mermaid.fit'); if (m && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openZoom(m); } });
+
+    $('#menu').onclick = () => document.body.classList.toggle('open');
+    $('#scrim').onclick = () => document.body.classList.remove('open');
+    $('#foot').textContent = `${data.notes.length} notes · ${date(data.exported)}`;
+    addEventListener('hashchange', route);
+    route();
+  </script>
+</body>
+</html>
