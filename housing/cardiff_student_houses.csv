@@ -312,8 +312,8 @@ Richards Street Cardiff,6,2,744,9,152.31,3960,No,01/07/2027,Interlet Group,https
 "Merthyr Street, Cathays, CF24 4JL",6,2,770,10,162.0,4212,Yes,03/07/2027,UniHomes,https://www.unihomes.co.uk/property/2145781294/cardiff/cathays/6-bedroom-student-house/merthyr-street
 Merthyr Street Cardiff,5,2,770,10,150.0,3250,No,01/07/2027,Interlet Group,https://www.rightmove.co.uk/properties/94646925
 Merthyr Street Cardiff,5,2,770,10,145.38,3150,No,01/08/2027,Interlet Group,https://www.rightmove.co.uk/properties/94127415
-Merthyr Street Cardiff,4,1,770,10,138.46,2400,No,01/08/2027,Interlet Group,https://www.rightmove.co.uk/properties/94412418
 Merthyr Street Cardiff,4,1,770,10,144.23,2500,No,01/07/2027,Interlet Group,https://www.rightmove.co.uk/properties/94412415
+Merthyr Street Cardiff,4,1,770,10,138.46,2400,No,01/08/2027,Interlet Group,https://www.rightmove.co.uk/properties/94412418
 "Merthyr Street, Cathays, CF24 4JL",4,1,771,10,165.47,2868,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/1349389567/cardiff/cathays/4-bedroom-student-house/merthyr-street
 "Merthyr Street, Cathays, CF24 4JL",4,1,771,10,171.24,2968,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/539557059/cardiff/cathays/4-bedroom-student-house/merthyr-street
 "City Road Roath, Roath, CF24 3BN",5,2,772,10,143.0,3098,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/912622444/cardiff/roath/5-bedroom-student-house/city-road-roath
@@ -500,7 +500,6 @@ Dalton Street Cardiff,5,3,930,12,138.46,3000,No,01/08/2027,Interlet Group,https:
 "Llantrisant Street, Cathays, ",4,1,954,12,113.08,1960,No,01/07/2027,Cardiff Student Letting,https://www.rightmove.co.uk/properties/94461360
 "Llantrisant Street, Cathays, ",5,2,954,12,131.54,2850,No,01/07/2027,Cardiff Student Letting,https://www.rightmove.co.uk/properties/94782372
 "Llantrisant Street, Cathays, Cardiff",5,,954,12,129.23,2800,No,01/07/2027,Cardiff Student Letting,https://www.rightmove.co.uk/properties/94502586
-"31 Glenroy Street, CF24",7,2,959,12,129,,No,01/07/2027,Housr,https://www.housr.com/en-gb/student-accommodation/cardiff/property/31476
 "Rhymney Terrace, Cathays, CF24",3,1,960,12,132.69,1725,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94607487
 "Dalton Street, Cathays, CF24 4HB",7,2,963,12,136.0,4125,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/752961848/cardiff/cathays/7-bedroom-student-house/dalton-street
 "St Peters Street, Cathays",5,2,964,12,123.46,2675,No,01/07/2027,CPS Homes,https://www.cpshomes.co.uk/renting/properties/Cathays/10324272
@@ -510,10 +509,11 @@ Dalton Street Cardiff,5,3,930,12,138.46,3000,No,01/08/2027,Interlet Group,https:
 "Mackintosh Place, Cathays, ",7,2,965,12,143.08,4340,No,01/07/2027,Cardiff Student Letting,https://www.rightmove.co.uk/properties/94339707
 "Keppoch Street, Roath, Cardiff",3,1,967,12,117.69,1530,No,01/07/2027,Cardiff Student Letting,https://www.rightmove.co.uk/properties/94550589
 "Albany Road, Roath",3,,968,12,126.92,1650,No,01/07/2027,JNR properties,https://www.rightmove.co.uk/properties/96442470
-"Albany Road, Roath",3,,968,12,126.92,1650,No,01/07/2027,JNR properties,https://www.rightmove.co.uk/properties/96442470
-"Albany Road, Roath",3,,968,12,126.92,1650,No,01/07/2027,JNR properties,https://www.rightmove.co.uk/properties/96442470
-"Albany Road, Roath",3,,968,12,126.92,1650,No,01/07/2027,JNR properties,https://www.rightmove.co.uk/properties/96442470
 "Strathnairn Street, Roath, CF24 3JN",5,2,971,12,164.0,3553,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/632713701/cardiff/roath/5-bedroom-student-house/strathnairn-street
+"Plasnewydd Place, Roath, Cardiff",7,3,971,12,115.38,3500,No,01/07/2027,The Living Room Letting Agency,https://www.rightmove.co.uk/properties/94400547
+"Plasnewydd Place, Roath, Cardiff",7,3,971,12,115.38,3500,No,01/07/2027,The Living Room Letting Agency,https://www.rightmove.co.uk/properties/94400547
+"Plasnewydd Place, Roath, Cardiff",7,3,971,12,115.38,3500,No,01/07/2027,The Living Room Letting Agency,https://www.rightmove.co.uk/properties/94400547
+"Plasnewydd Place, Roath, Cardiff",7,3,971,12,115.38,3500,No,01/07/2027,The Living Room Letting Agency,https://www.rightmove.co.uk/properties/94400547
 "Plasnewydd Place, Roath, Cardiff",7,3,971,12,115.38,3500,No,01/07/2027,The Living Room Letting Agency,https://www.rightmove.co.uk/properties/94400547
 Woodville Road Cardiff,5,2,973,12,133.85,2900,No,01/07/2027,Interlet Group,https://www.rightmove.co.uk/properties/94499409
 "Llantrisant Street, Cathays, CF24",4,1,975,12,145.38,2520,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94604025
