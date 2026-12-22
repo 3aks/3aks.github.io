@@ -388,7 +388,6 @@ Flora Street Cardiff,6,2,792,10,152.31,3960,No,01/07/2027,Interlet Group,https:/
 "Flora Street, Cathays, CF24",9,3,834,10,132.69,5175,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94468539
 "Bedford Street, Roath, Cardiff, CF24 3DA",4,1,836,10,129.23,2240,No,01/07/2027,Cardiff Student Letting,https://www.cardiffstudentletting.com/properties/2440
 "Richmond Road, Cathays",7,3,840,10,121.15,3675,No,01/07/2027,CPS Homes,https://www.cpshomes.co.uk/renting/properties/Cathays/10200545
-"Richmond Road, Cathays, CF24",7,3,840,10,143,4338,Yes,01/07/2027,Housr,https://www.housr.com/en-gb/student-accommodation/cardiff/property/32734
 "Harriet Street, Cathays, CF24 4BX",4,1,840,10,164.0,2843,Yes,01/08/2027,UniHomes,https://www.unihomes.co.uk/property/2101425063/cardiff/cathays/4-bedroom-student-house/harriet-street
 "Glenroy Street, Roath, Cardiff, CF24 3JX",4,1,845,11,126.92,2200,No,01/09/2027,Cardiff Student Letting,https://www.cardiffstudentletting.com/properties/2548
 "Hirwain Street, Cathays, CF24 4JH",9,3,846,11,144.0,5616,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/1769733654/cardiff/cathays/9-bedroom-student-house/hirwain-street
@@ -437,6 +436,7 @@ May Street Cardiff,6,2,876,11,133.85,3480,No,01/07/2027,Interlet Group,https://w
 "Minny Street, Cathays, Cardiff, CF24 4ET",4,1,886,11,137.31,2380,No,01/07/2027,Lettings Angels,https://www.rightmove.co.uk/properties/94601430
 "Minny Street, Cathays, CF24",7,2,886,11,115.38,3500,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94506717
 "Richmond Road, Cathays",7,2,887,11,121.15,3675,No,01/07/2027,CPS Homes,https://www.cpshomes.co.uk/renting/properties/Cathays/10201786
+"Richmond Road, Cathays, CF24",7,2,887,11,143,4338,Yes,01/07/2027,Housr,https://www.housr.com/en-gb/student-accommodation/cardiff/property/32698
 "Richards Street, Cathays, CF24",6,2,888,11,121.15,3150,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94507974
 "Treharris Street, Roath",4,1,890,11,114.23,1980,No,01/07/2027,CPS Homes,https://www.cpshomes.co.uk/renting/properties/Roath/10198804
 "Rhymney Street, Cathays, Cardiff",6,2,890,11,132.69,3450,No,01/07/2027,Amos PM,https://www.rightmove.co.uk/properties/96290325
@@ -776,6 +776,7 @@ Moy Road Cardiff,6,2,1423,18,129.23,3360,No,01/07/2027,Interlet Group,https://ww
 "Alfred Street, Roath, CF24",5,,1494,19,121.15,2625,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94556622
 "Donald Street Flat 1, Roath, CF24 4TN",3,1,1495,19,175.0,2275,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/2022541705/cardiff/roath/3-bedroom-student-house/donald-street-flat-1
 "Malefant Street, Cathays, CF24 4QF",5,1,1496,19,143.0,3098,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/1104174247/cardiff/cathays/5-bedroom-student-house/malefant-street
+"Tewkesbury Place, Cardiff, Cardiff (County of), CF24",4,,1500,19,103.85,1800,No,01/07/2027,Bay City Living,https://www.rightmove.co.uk/properties/86743541
 "Malefant Street, Cathays, CF24 4QF",7,3,1504,19,149.0,4520,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/2064997452/cardiff/cathays/7-bedroom-student-house/malefant-street
 "Angus Street, Roath, CF24",5,2,1509,19,132.69,2875,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/94555995
 Albany Road Cardiff,5,2,1511,19,115.38,2500,No,01/07/2027,Interlet Group,https://www.rightmove.co.uk/properties/95189070
@@ -822,7 +823,6 @@ Diana Street Cardiff,3,1,1558,19,126.92,1650,No,01/07/2027,Interlet Group,https:
 "Mackintosh Place, Roath, CF24 4RT",6,2,1648,21,162.0,4212,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/804384830/cardiff/roath/6-bedroom-student-house/mackintosh-place
 "Shirley Road, Roath, CF23 5HL",5,2,1654,21,167.0,3618,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/124336375/cardiff/roath/5-bedroom-student-house/shirley-road
 "Shirley Road, Roath, CF23 5HL",6,2,1654,21,141.0,3666,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/1635735509/cardiff/roath/6-bedroom-student-house/shirley-road
-"Adamsdown Church, Adamsdown, CF24",3,1,1656,21,153,1989,Yes,01/07/2027,Housr,https://www.housr.com/en-gb/student-accommodation/cardiff/property/28940
 "Talygarn Street, Heath, CF14 3PT",5,2,1663,21,156.0,3380,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/517395532/cardiff/heath/5-bedroom-student-house/talygarn-street
 Cross Place Cardiff,5,2,1687,21,121.15,2625,No,01/07/2027,Interlet Group,https://www.rightmove.co.uk/properties/94574181
 "Cross Place, Cathays, CF14 3AQ",5,2,1690,21,146.16,3167,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/1165440982/cardiff/cathays/5-bedroom-student-house/cross-place
@@ -859,6 +859,7 @@ Cross Place Cardiff,5,2,1687,21,121.15,2625,No,01/07/2027,Interlet Group,https:/
 "North Road, Heath, CF14 3BJ",7,6,1836,23,172.0,5217,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/784330443/cardiff/heath/7-bedroom-student-house/north-road
 "North Road, Cathays, Cardiff, CF14 3BJ",6,2,1850,23,115.38,3000,No,07/07/2027,Lettings Angels,https://www.rightmove.co.uk/properties/95500260
 "New Zealand Road, Heath, Cardiff, CF14 3BR",5,2,1866,23,118.85,2575,No,01/09/2027,Lettings Angels,https://www.rightmove.co.uk/properties/96564276
+"46 Manor Street, CF14",6,2,1870,23,141,,No,01/07/2027,Housr,https://www.housr.com/en-gb/student-accommodation/cardiff/property/31483
 "Rawden Place, Canton, Cardiff, CF11 6LF",5,2,1871,23,150.0,3250,No,01/08/2027,Cardiff Student Letting,https://www.cardiffstudentletting.com/properties/2498
 "Llanishen Street, Heath, CF14",6,3,1878,23,126.92,3300,No,01/07/2027,2 Let 2,https://www.rightmove.co.uk/properties/168466295
 "Canada Road, Heath, CF14 3BY",5,2,1886,24,141.0,3055,Yes,01/07/2027,UniHomes,https://www.unihomes.co.uk/property/727896935/cardiff/heath/5-bedroom-student-house/canada-road
